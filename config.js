@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://everyone-ips-designated-velvet.trycloudflare.com", "updatedAt": 1796453939};
+window.PUBLIC_SITE = {"controlUrl": "https://4c67146c.r7.cpolar.cn", "updatedAt": 1796453954};
