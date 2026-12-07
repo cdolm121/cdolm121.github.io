@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://specifications-plumbing-publicity-teachers.trycloudflare.com", "updatedAt": 1796608555};
+window.PUBLIC_SITE = {"controlUrl": "https://598593ef.r7.cpolar.cn", "updatedAt": 1796608562};
