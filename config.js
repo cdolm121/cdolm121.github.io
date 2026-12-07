@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://373d34bb.r7.cpolar.cn", "updatedAt": 1796602330};
+window.PUBLIC_SITE = {"controlUrl": "https://coupled-households-spin-exclusive.trycloudflare.com", "updatedAt": 1796602631};
