@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://8eab36a.r7.cpolar.cn", "updatedAt": 1797004464};
+window.PUBLIC_SITE = {"controlUrl": "https://attitude-conference-hostels-lover.trycloudflare.com", "updatedAt": 1797126599};
