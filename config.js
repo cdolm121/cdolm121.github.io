@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://extensive-find-vault-netscape.trycloudflare.com", "updatedAt": 1797128118};
+window.PUBLIC_SITE = {"controlUrl": "https://7794e366.r7.cpolar.cn", "updatedAt": 1797128491};
