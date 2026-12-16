@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://4e3acbb0.r7.cpolar.cn", "updatedAt": 1797369104};
+window.PUBLIC_SITE = {"controlUrl": "https://4bf58df4.r7.cpolar.cn", "updatedAt": 1797396258};
