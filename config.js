@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "", "offline": true, "updatedAt": 1798186564};
+window.PUBLIC_SITE = {"controlUrl": "https://dpfsj-171-213-187-232.free.pinggy.net", "updatedAt": 1798186575};
