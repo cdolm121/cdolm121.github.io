@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://5de11f69.r7.cpolar.cn", "updatedAt": 1798435256};
+window.PUBLIC_SITE = {"controlUrl": "https://qxhft-171-213-191-138.free.pinggy.net", "updatedAt": 1798436146};
