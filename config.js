@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://zpfxg-171-222-187-46.free.pinggy.net", "updatedAt": 1798834565};
+window.PUBLIC_SITE = {"controlUrl": "https://nsnwo-171-222-187-46.free.pinggy.net", "updatedAt": 1798837567};
