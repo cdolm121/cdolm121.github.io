@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://kqotm-171-222-187-46.free.pinggy.net", "updatedAt": 1798799496};
+window.PUBLIC_SITE = {"controlUrl": "https://wpjij-171-222-187-46.free.pinggy.net", "updatedAt": 1798802502};
