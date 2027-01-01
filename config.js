@@ -1,1 +1,1 @@
-window.PUBLIC_SITE = {"controlUrl": "https://ikeiq-171-222-187-46.free.pinggy.net", "updatedAt": 1798781975};
+window.PUBLIC_SITE = {"controlUrl": "https://dozgh-171-222-187-46.free.pinggy.net", "updatedAt": 1798784979};
